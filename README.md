@@ -37,8 +37,8 @@ The estimated positions are then sorted programmatically using Python to reconst
 
 ## Research Materials
 
-- [Research Proposal](research-proposal.pdf)
-- [Research Poster](research-poster.pdf)
+- [Research Proposal](https://drive.google.com/file/d/1_Mkuhw0FYzBvX-nivkykKYVNeUeiE4G1/view?usp=sharing)
+- [Research Poster](https://drive.google.com/file/d/1TgAu05BYAdtGtZj3DTurcETzeEuP13Gf/view?usp=sharing)
 
 ## Technologies
 
