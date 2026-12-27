@@ -37,8 +37,8 @@ The estimated positions are then sorted programmatically using Python to reconst
 
 ## Research Materials
 
-- [Research Proposal](maldonado-angel-poster.pdf)
-- [Research Poster](https://drive.google.com/file/d/1TgAu05BYAdtGtZj3DTurcETzeEuP13Gf/view?usp=sharing)
+- [Research Proposal](research-paper.pdf)
+- [Research Poster](maldonado-angel-poster.pdf)
 
 ## Technologies
 
